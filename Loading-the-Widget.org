@@ -2,4 +2,4 @@ To load the Widget follow this link: https://streamelements.com/dashboard/overla
 You will need a Streamelements-Account to use and modify the widget.
 
 It will then be copied into your  "My Overlays" Area of Streamelements. 
-![](https://gyazo.com/82976d8c5221ab68f559203690403914)
+[[https://gyazo.com/82976d8c5221ab68f559203690403914]]
